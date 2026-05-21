@@ -59,8 +59,12 @@
   <a href="https://www.linkedin.com/in/ali-tharwat-902817321/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
   </a>
-  <a href="https://my-protofilio-eta.vercel.app/" target="_blank">
+  <a href="[https://my-protofilio-eta.vercel.app/](https://ali-tharwat-portfolio.netlify.app/)" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Portfolio&logo=About.me&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo"  />
+  </a>
+
+  <a href="https://drive.google.com/file/d/1L3dK5vrIHi9A_qCAHBqTYugdyvhKuIpm/preview" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=About.me&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
   </a>
 </div>
 
