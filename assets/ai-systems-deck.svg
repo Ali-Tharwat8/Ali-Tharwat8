@@ -82,7 +82,7 @@
     <circle cx="30" cy="180" r="4" fill="#34D399"/>
     <circle cx="44" cy="180" r="4" fill="#38BDF8"/>
     <text x="122" y="184" class="sub" fill="#CBD5E1">HOG · SVM · ENSEMBLE</text>
-    <text x="109" y="203" class="sub" fill="#34D399">1ST / 16 · 99.93% · 5 ms</text>
+    <text x="109" y="203" class="sub" fill="#34D399">P1 #1 · 99.78% · CPU ONLY</text>
   </g>
 
   <!-- MONITOR 3: OS SCHEDULER -->
